@@ -1,0 +1,151 @@
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #e9428e;
+    --text-primary: #1f2937;
+    --text-secondary: #6b7280;
+    --bg-primary: #ffffff;
+    --bg-secondary: #f9fafb;
+    --border-color: #e5e7eb;
+    --hover-bg: #f3f4f6;
+    --max-width: 880px;
+    --font-main: 'EB Garamond', 'Crimson Text', Georgia, serif;
+
+    /* Unified font sizes — 5 tiers only */
+    --font-large: 1.8rem;     /* Section titles */
+    --font-medium: 1.1rem;    /* Card titles, h3 */
+    --font-normal: 1rem;      /* Body text */
+    --font-small: 0.88rem;    /* Secondary text, tags, meta */
+    --font-xs: 0.75rem;       /* Tiny labels, tag pills on cards */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--text-primary);
+    line-height: 1.65;
+    background: var(--bg-primary);
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1.5rem 4rem;
+}
+
+.nav-bar {
+    position: sticky;
+    top: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-color);
+    z-index: 100;
+    padding: 0.8rem 0;
+}
+
+.nav-container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-links a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: var(--font-small);
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+.header-section {
+    padding: 3rem 0 2rem;
+}
+
+.name {
+    font-size: 2.4rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.contact-info p {
+    margin: 0.2rem 0;
+    color: var(--text-secondary);
+}
+
+.social-links {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 1rem;
+}
+
+.social-links img {
+    width: 22px;
+    height: 22px;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.social-links a:hover img {
+    opacity: 1;
+}
+
+.section {
+    margin-top: 3rem;
+    padding-top: 1rem;
+}
+
+.section-title {
+    font-size: var(--font-large);
+    margin-bottom: 1.2rem;
+    color: var(--text-primary);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.highlight-link {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.highlight-link:hover {
+    text-decoration: underline;
+}
+
+.projects-item, .education-item, .award-item {
+    margin-bottom: 1.2rem;
+}
+
+@media (max-width: 640px) {
+    .header-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .nav-links {
+        gap: 1rem;
+    }
+    .name {
+        font-size: 2rem;
+    }
+}
